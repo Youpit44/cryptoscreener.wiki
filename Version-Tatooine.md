@@ -16,3 +16,6 @@ Les API utilisées sont les suivantes :
    - https://api.idex.market/returnTicker
 * Infura : *Clé requise*
    - https://mainnet.infura.io/
+
+18/05/18:
+- Refonte de l'interface utilisateur terminée. Bootstrap 4
